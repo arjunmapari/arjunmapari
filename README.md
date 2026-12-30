@@ -55,8 +55,7 @@ Welcome to my GitHub profile! I'm an aspiring software developer passionate abou
 
 - 🐙 **GitHub:** [@arjunmapari](https://github.com/arjunmapari)
 - 💼 **LinkedIn:** https://www.linkedin.com/in/arjun-mapari-a0475b3b3/
-- 🌐 **Portfolio:** Add your portfolio URL when available
-
+- 🌐 **Portfolio:** https://arjunmapari.netlify.app/
 ---
 
 ## ⭐ A Little About My Journey
